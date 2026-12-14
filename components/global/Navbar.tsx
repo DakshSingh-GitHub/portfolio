@@ -61,6 +61,11 @@ export default function Navbar() {
 
     const projectLinks = [
         {
+            href: "/projects/tinydb",
+            name: "TinyDB",
+            description: "Embedded C++23 ACID relational database engine with ARIES WAL, B+ trees & JDBC.",
+        },
+        {
             href: "/projects/docs-drive",
             name: "DocsDrive (Hack Day Sonipat)",
             description: "Automated documentation drift detection CI/CD check & Python core engine.",

@@ -49,10 +49,23 @@ const projectDetails = {
         "Automated CI/CD documentation drift detection system developed for Hacktoberfest 2026 (Hack Day Sonipat - Team HisenBugs).",
         "AST semantic change extraction (Python/TS) coupled with hybrid retrieval (BM25 + nomic-embed-text dense embeddings via RRF) and local LLM verification (gemma4:e4b).",
         "Dockerized GitHub Action with inline PR suggestions, bi-directional code-to-doc sentence mapping, and Next.js + retro 3D CRT workstation dashboard.",
+    ],
+    tinydb: [
+        "Embedded, ACID-compliant, SQLite-style relational CLI database engine built from scratch in C++23 with zero external runtime dependencies.",
+        "4KB slotted-page storage, Clock buffer pool with RAII page guards, CRC32 binary WAL with 3-phase ARIES crash recovery, and disk-backed B+ tree indexes.",
+        "Pull-based Volcano SQL pipeline, interactive REPL with dot-commands, and TinyDB-Net Java 25+ FFM virtual-thread TCP server & JDBC driver.",
     ]
 };
 
 const ProjectDesc = [
+    {
+        title: "TinyDB",
+        desc: "Embedded, ACID-compliant, SQLite-style relational database engine written from scratch in C++23 with 4KB slotted pages, ARIES WAL crash recovery, B+ tree indexes, Volcano SQL execution, and a Java 25+ JDBC server.",
+        href: "/projects/tinydb",
+        img: "/projects/tinydb.png",
+        key: 9,
+        details: projectDetails.tinydb,
+    },
     {
         title: "DocsDrive",
         desc: "Automated CI/CD documentation drift detection engine & Python core. Pinpoints exact stale doc sentences caused by PR code changes using AST extraction, hybrid BM25 + dense vector embeddings, and local Ollama LLM verification.",
@@ -68,6 +81,14 @@ const ProjectDesc = [
         img: "/projects/code_judge.png",
         key: 4,
         details: projectDetails.vlyxir,
+    },
+    {
+        title: "CodeCartofy",
+        desc: "Interactive codebase cartography, AST dependency graphing & AI architectural copilot. Features in-browser Babel parsing, real-time 2D force physics, O(V+E) DFS circular loop detection, and dual-tier persistence.",
+        href: "/projects/code-cartofy",
+        img: "/projects/code_cartofy.png",
+        key: 7,
+        details: projectDetails.codeCartofy,
     },
     {
         title: "Library Management",
@@ -108,14 +129,6 @@ const ProjectDesc = [
         img: "/projects/portfolio.png",
         key: 3,
         details: projectDetails.portfolio,
-    },
-        {
-        title: "CodeCartofy",
-        desc: "Interactive codebase cartography, AST dependency graphing & AI architectural copilot. Features in-browser Babel parsing, real-time 2D force physics, O(V+E) DFS circular loop detection, and dual-tier persistence.",
-        href: "/projects/code-cartofy",
-        img: "/projects/code_cartofy.png",
-        key: 7,
-        details: projectDetails.codeCartofy,
     },
     {
         title: "Coal-Me-Later (DataMiners)",
